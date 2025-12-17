@@ -1,0 +1,25 @@
+{
+  "name": "servibarrio-backend",
+  "version": "1.0.0",
+  "description": "Backend API para Servibarrio - Sistema de gestión de servicios técnicos",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "servibarrio",
+    "backend",
+    "api",
+    "mysql",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "mysql2": "^3.6.5"
+  }
+}
